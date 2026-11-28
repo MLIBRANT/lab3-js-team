@@ -32,3 +32,14 @@ const oceny = [
 { przedmiot: 'CSS', ocena: 3 }
 ];
 wypisz(${oceny[1].przedmiot}: ${oceny[1].ocena});
+
+//Zadanie 3: obiekty i metody tablic
+const oceny = [
+    { przedmiot: 'JavaScript', ocena: 5 },
+    { przedmiot: 'Git', ocena: 4 },
+    { przedmiot: 'HTML', ocena: 5 },
+    { przedmiot: 'CSS', ocena: 3 }
+];
+
+wypisz(${oceny[1].przedmiot}: ${oceny[1].ocena});
+oceny.forEach(o => wypisz(${o.przedmiot} – ocena: ${o.ocena}));
