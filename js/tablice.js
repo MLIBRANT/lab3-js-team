@@ -43,3 +43,13 @@ const oceny = [
 
 wypisz(${oceny[1].przedmiot}: ${oceny[1].ocena});
 oceny.forEach(o => wypisz(${o.przedmiot} – ocena: ${o.ocena}));
+
+const nazwy = oceny.map(o => o.przedmiot);
+wypisz(Przedmioty: ${nazwy.join(', ')});
+
+const piatki = oceny.filter(o => o.ocena === 5);
+wypisz(Piątki (${piatki.length}): ${piatki.map(o => o.przedmiot).join(', ')});
+
+let suma = 0;
+oceny.forEach(o => { suma += o.ocena; });
+wypisz(Średnia ocen: ${(suma / oceny.length).toFixed(2)})
